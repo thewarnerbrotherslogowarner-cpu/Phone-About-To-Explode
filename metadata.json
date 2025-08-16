@@ -1,0 +1,5 @@
+{
+  "name": "Not A Simulation",
+  "description": "A web application that recreates the viral video of a Samsung Galaxy Note 7 with an exploding countdown timer, for a dramatic, interactive experience.",
+  "requestFramePermissions": []
+}
